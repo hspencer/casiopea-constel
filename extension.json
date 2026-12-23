@@ -1,6 +1,6 @@
 {
 	"name": "Casiopea-Con§tel",
-	"version": "0.19.0",
+	"version": "0.19.1",
 	"author": [
 		"[https://herbertspencer.net Herbert Spencer González]",
 		".:TIG:. Taller de Investigaciones Gráficas, e[ad] Escuela de Arquitectura y Diseño, Pontificia Universidad Católica de Valparaíso"
@@ -415,6 +415,7 @@
 				"constellation-empty",
 				"constellation-as-list",
 				"constellation-edges",
+				"constellation-theme-tint",
 				"constellation-concepts",
 				"constellation-concepts-words",
 				"constellation-concepts-nodes",

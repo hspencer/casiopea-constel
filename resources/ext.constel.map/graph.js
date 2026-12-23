@@ -967,7 +967,8 @@ function draw( container, data, view ) {
 	// proporcional a lo que aporta cada uno (spec: ConceptMap.ReaderContributions).
 	// Color propio de un tema (view.conceptColors): pinta el texto y el círculo
 	// de sus conceptos; el aporte de los lectores, si lo hay, va por encima.
-	if ( view.conceptColors ) {
+	// Con el tinte apagado no se tiñe nada (ni texto ni círculos).
+	if ( view.themeTint && view.conceptColors ) {
 		view.conceptColors.forEach( ( color, id ) => {
 			// El texto de un concepto con círculo (modo nodos) va siempre en el color del texto.
 			if ( nodeEls.has( id ) && !washEls.has( id ) && !dotEls.has( id ) ) {

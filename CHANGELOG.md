@@ -1,5 +1,17 @@
 # Changelog — Casiopea-Con§tel
 
+## 0.19.1 — 2026-12-23
+
+- **Apagar el tinte dejaba el color del texto en el grafo**: con el interruptor
+  de tema apagado, un segundo paso del render (`conceptColors`) seguía tiñendo
+  los rótulos y círculos con el color de su tema, ignorando el interruptor. Se
+  notaba sobre todo en navegadores con desenfoque (Firefox, Safari): el fulgor
+  desaparecía pero el texto quedaba coloreado. Ahora apagado no tiñe nada.
+- **Tooltip del interruptor de tema**: la clave `constellation-theme-tint`
+  estaba en los archivos de i18n pero no registrada en el módulo ResourceLoader,
+  así que `mw.msg()` devolvía la clave cruda y el `title` del interruptor salía
+  roto. Registrada en `extension.json`.
+
 ## 0.19.0 — 2026-12-23
 
 - **Mostrar u ocultar el color de los temas en el grafo**: un interruptor nuevo
