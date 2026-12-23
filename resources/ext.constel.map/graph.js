@@ -1468,7 +1468,7 @@ function draw( container, data, view ) {
 	};
 	const turn = ( dx, dy ) => {
 		yaw += dx * 0.008;
-		pitch = Math.max( -1.4, Math.min( 1.4, pitch + dy * 0.008 ) );
+		pitch = Math.max( -1.4, Math.min( 1.4, pitch - dy * 0.008 ) );
 	};
 	// Capturar un puntero que ya se soltó lanza: no debe cortar el gesto.
 	const capture = ( id ) => {
