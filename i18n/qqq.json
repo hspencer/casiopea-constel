@@ -48,6 +48,7 @@
 	"constellation-rings-close-hint": "Tooltip of the back arrow in the rings view.",
 	"constellation-as-list": "Summary of the text alternative of the graph.",
 	"constellation-edges": "Label of the checkbox that shows the links.",
+	"constellation-theme-tint": "Label of the switch that tints concepts in the graph with their theme colour; when off, every label is shown in the text colour.",
 	"constellation-reader-color": "Label of the color picker in a reader pill. $1 is the reader name.",
 	"constellation-theme-color": "Label of the color picker before a theme name. $1 is the theme name.",
 	"constellation-sections-hint": "Tooltip of the readers icon in the map filter row.",

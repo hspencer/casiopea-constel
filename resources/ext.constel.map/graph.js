@@ -809,7 +809,7 @@ function draw( container, data, view ) {
 		if ( !is3d && node.pin ) {
 			classes.push( 'constel-graph__node--pinned' );
 		}
-		if ( theme !== undefined ) {
+		if ( view.themeTint && theme !== undefined ) {
 			// Clases: constel-graph__node--cat-0 … constel-graph__node--cat-7
 			classes.push( 'constel-graph__node--cat-' + ( theme % CATEGORIES ) );
 		}
@@ -825,11 +825,11 @@ function draw( container, data, view ) {
 		} );
 		text.textContent = node.label;
 		// Sin desenfoque (iOS, móviles) el tema lo lleva el color del texto.
-		const tint = view.conceptColors && view.conceptColors.get( node.id );
+		const tint = view.themeTint && view.conceptColors && view.conceptColors.get( node.id );
 		if ( !view.wash && theme !== undefined && tint ) {
 			text.style.fill = tint;
 		}
-		if ( view.wash && theme !== undefined && labelled( node ) ) {
+		if ( view.themeTint && view.wash && theme !== undefined && labelled( node ) ) {
 			const wash = svg( 'rect', { class: 'constel-graph__wash' } );
 			wash.style.fill = ( view.conceptColors && view.conceptColors.get( node.id ) ) ||
 				`var(--constel-cat-${ theme % CATEGORIES })`;

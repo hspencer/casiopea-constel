@@ -1,7 +1,15 @@
 # Changelog — Casiopea-Con§tel
 
-## Sin publicar
+## 0.19.0 — 2026-12-23
 
+- **Mostrar u ocultar el color de los temas en el grafo**: un interruptor nuevo
+  (ícono Lucide `palette`) al final de los ajustes del mapa, junto al control
+  del tema, en `Especial:Constelación`. Encendido (por omisión) los conceptos
+  van teñidos con el color de su tema; apagado, todos los rótulos van en color
+  de texto, sin el teñido ni las cajas difuminadas, que no se ven bien en todos
+  los navegadores. Se recuerda por navegador.
+- **Rotación 3D del grafo**: el arrastre vertical va con el eje Y invertido, de
+  modo que arrastrar hacia abajo inclina el mapa en el sentido esperado.
 - El panel lateral de `Especial:Constelación` ya no lleva la papelera de borrar
   bajo cada §: borrar un § se hace sólo desde su ventana sobre el texto.
 

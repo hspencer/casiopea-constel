@@ -741,21 +741,21 @@ function themesPanel( box, themes, ctx ) {
 		const section = el( 'section', 'constel-theme constel-theme--cat-' + color );
 		const fb = feedbackBox();
 		// El color del tema (el mismo del grafo) va en el título, sin viñeta.
-		const title = el( 'h5', 'constel-theme__title' );
+		const heading = el( 'h5', 'constel-theme__title' );
 		if ( ctx.themeColor ) {
 			const current = ctx.themeColor( theme, color );
-			title.style.color = current;
-			title.append( themeSwatch( theme, current, title, ctx ) );
+			heading.style.color = current;
+			heading.append( themeSwatch( theme, current, heading, ctx ) );
 		}
 		if ( ctx.editable ) {
-			title.append( ...themeTitle( theme, section, fb, ctx, fail ) );
+			heading.append( ...themeTitle( theme, section, fb, ctx, fail ) );
 		} else {
-			title.textContent = theme.label;
+			heading.textContent = theme.label;
 			if ( ctx.deletable ) {
-				title.append( themeDelete( theme, section, fb, ctx, fail ) );
+				heading.append( themeDelete( theme, section, fb, ctx, fail ) );
 			}
 		}
-		section.append( title );
+		section.append( heading );
 
 		const chips = el( 'ul', 'constel-chips' );
 		theme.concepts.forEach( ( c ) => {

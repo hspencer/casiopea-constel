@@ -48,6 +48,7 @@
 	"constellation-rings-close-hint": "Back to the map, with the same concept chosen",
 	"constellation-as-list": "Show as a list",
 	"constellation-edges": "Show the links between concepts (the pull between them stays even when hidden)",
+	"constellation-theme-tint": "Colour the concepts by their theme; when off, every label is drawn in the text colour (the colour does not render well in every browser)",
 	"constellation-reader-color": "Color of $1 on the map (click to change it)",
 	"constellation-theme-color": "Color of the theme “$1” on the map (click to change it)",
 	"constellation-sections-hint": "Sections of: only the § of these readers (by default, you); “Everyone” includes all of them",

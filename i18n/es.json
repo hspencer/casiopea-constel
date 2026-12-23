@@ -48,6 +48,7 @@
 	"constellation-rings-close-hint": "Volver al mapa, con el mismo concepto elegido",
 	"constellation-as-list": "Ver como lista",
 	"constellation-edges": "Mostrar las aristas, que son las relaciones entre conceptos (la atracción entre ellos se mantiene aunque se oculten)",
+	"constellation-theme-tint": "Colorear los conceptos con el color de su tema; apagado, todos los rótulos van en color de texto (el color no se ve bien en todos los navegadores)",
 	"constellation-reader-color": "Color de $1 en el mapa (clic para cambiarlo)",
 	"constellation-theme-color": "Color del tema «$1» en el mapa (clic para cambiarlo)",
 	"constellation-sections-hint": "Secciones de: sólo los §§ de estos lectores (por omisión, tú); «Todos» los incluye a todos",

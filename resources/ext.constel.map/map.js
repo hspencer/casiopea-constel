@@ -195,6 +195,10 @@ function main( root ) {
 		mode: prefs().mode === '3d' ? '3d' : '2d',
 		autorotate: !!prefs().autorotate,
 		edges: prefs().edges !== false,
+		// Teñir los conceptos con el color de su tema; apagado, todos los rótulos
+		// van en color de texto (el tinte y las cajas wash no se ven bien en todos
+		// los navegadores). Se recuerda por navegador.
+		themeTint: prefs().themeTint !== false,
 		// Conceptos como 'words' (palabras, por omisión) o 'nodes' (círculos).
 		// Ambos se recuerdan
 		// por navegador.
@@ -553,6 +557,16 @@ function main( root ) {
 		label.append( range, out );
 		forces.append( label );
 	} );
+
+	// Teñir o no los conceptos con el color de su tema (apagado: todos en color de
+	// texto). Va al final de los ajustes, junto al control del tema.
+	const themeTint = toggle( 'palette', mw.msg( 'constellation-theme-tint' ), state.themeTint, ( on ) => {
+		state.themeTint = on;
+		savePref( 'themeTint', on );
+		renderSoon();
+	}, true );
+	themeTint.label.classList.add( 'constel-map__force' );
+	forces.append( themeTint.label );
 
 	// Con varios lectores el mapa parte con el traslape al 100 % y el mismo
 	// texto en 0 % (lo que une a lectores distintos), salvo que quien mira ya
@@ -985,6 +999,8 @@ function main( root ) {
 				fill: full,
 				themeOf: themeIndex(),
 				conceptColors: conceptColors(),
+				// Apagado: ningún rótulo lleva color de tema (ni clase --cat-N ni wash).
+				themeTint: state.themeTint,
 				// Prueba: el tema como fondo desenfocado del rótulo; ?wash=0 la apaga.
 				wash: mw.util.getParamValue( 'wash' ) !== '0' && !device.isMobile(),
 				// iOS y móviles: sin desenfoque (texto del color del tema) ni animaciones.

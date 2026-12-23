@@ -1519,6 +1519,7 @@ span.constel-mine__page {
 }
 
 /* Ícono del título de los temas: el tono del label de los deslizadores. */
+/* stylelint-disable-next-line no-descending-specificity -- no se solapa con el ícono del toggle de la barra */
 .constel-side__title .constel-i {
 	color: var( --constel-icon );
 }
